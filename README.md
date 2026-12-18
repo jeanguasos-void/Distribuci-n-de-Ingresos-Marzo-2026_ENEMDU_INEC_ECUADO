@@ -1,4 +1,4 @@
-# Ingreso per cápita en Ecuador – Marzo 2026
+# Ingreso per cápita por hogar en Ecuador – Marzo 2026
 
 Análisis exploratorio del ingreso per cápita utilizando datos de la ENEMDU (marzo 2026).
 
